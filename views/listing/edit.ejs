@@ -1,0 +1,50 @@
+
+   <% layout("/layouts/boilerplate") -%>
+
+<body>
+    <div class="row">
+        <div class=".col-8 offset-2 ">
+            <br><br>
+    <h1>Create New listing</h1>
+    <hr>
+<form action="/listening/<%= listing._id %>?_method=PUT" method="POST">        <br>
+
+
+    <div class="mb-3">
+          
+        <label for="title" class="form-label">Title:</label>
+       <input type="text" name="title" value="<%=listing.title %>" class="font-control">
+    </div>
+
+    <div  class="mb-3">
+        <label for="description" class="form-label">Description:</label>
+        <textarea name="description"  class="font-control" ><%=listing.description %></textarea>
+    </div>
+    <div class="mb-3">
+        <label for="image" class="form-label">Image url:</label>
+        <input type="text"  class="font-control" name="image.url" value="<%=listing.image.url %>">
+    </div>
+    <div class="mb-3 col-md-4">
+        <label for="price" class="form-label">Price:</label>
+        <input type="number" name="price" value="<%=listing.price %>">
+    </div>
+    <div class="mb-3 ">
+        <label for="location" class="form-label">location:</label>
+        <input type="text" name="location" value="<%=listing.location %>">
+    </div>
+
+    <div class="mb-3 col-md-8">
+        <label for="country" class="form-label">country:</label>
+        <input type="text" name="country" value="<%=listing.country %>">
+    </div>
+    <button type="submit" class="btn btn-dark editbtn">Edit</button>
+</form>
+    </div>
+</div>   
+<br><br>    
+
+</body>
+
+
+
+
